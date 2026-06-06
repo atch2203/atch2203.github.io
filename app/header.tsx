@@ -13,19 +13,19 @@ const links = [
   },
   {
     text: "Projects",
-    link: '/projects'
+    link: '/projects/'
   },
   {
     text: 'About Me',
-    link: '/about'
+    link: '/about/'
   },
   {
     text: 'Split The Bill',
-    link: "/split-the-bill"
+    link: 'https://stb.atch.dev'
   },
   {
     text: 'Blog',
-    link: '/blog'
+    link: 'https://blog.atch.dev'
   }
 ]
 
@@ -63,7 +63,7 @@ function NavBar() {
   const path = usePathname();
 
   const liClass = `block py-5 px-3
-          text-gray-900 rounded md:border-0 md:p-0
+          text-white rounded md:border-0 md:p-0
           dark:text-white hover:bg-blue-400 md:hover:bg-transparent md:hover:text-gray-400 `;//md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent
   const onpage = ` max-md:bg-blue-500`;
 
@@ -75,7 +75,7 @@ function NavBar() {
               initial={{scaleX:0}}
               animate={{scaleX:1}}
               exit={{scaleX:0}}
-              className="absolute top-full block h-[2px] w-full bg-black max-md:hidden" />
+              className="absolute top-full block h-[2px] w-full bg-white max-md:hidden" />
         )}
 
         {obj.text}

@@ -8,7 +8,7 @@ import Footer from "./footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "atch2203's website"
+  title: "atch2203"
 };
 
 export default function RootLayout({
